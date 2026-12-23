@@ -11,7 +11,7 @@
     "db:generate": "prisma generate",
     "db:push": "prisma db push",
     "db:seed": "tsx prisma/seed.ts",
-    "test": "tsx --test src/lib/messaging/*.test.ts src/lib/security/*.test.ts",
+    "test": "tsx --test src/lib/messaging/*.test.ts src/lib/security/*.test.ts src/lib/monitoring/*.test.ts",
     "check:secrets": "sh scripts/check-secret-env.sh",
     "worker:sms": "tsx src/lib/workers/sms.ts",
     "worker:build": "tsx src/lib/workers/container-build.ts"
