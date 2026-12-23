@@ -12,6 +12,7 @@ import {
   SITE_TAGLINE,
   websiteJsonLd,
 } from "@/lib/seo";
+import { BrowserErrorReporter } from "@/components/monitoring/browser-error-reporter";
 import "./globals.css";
 
 const body = Plus_Jakarta_Sans({
@@ -94,6 +95,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
           <ClickLoader />
           {children}
         </ThemeProvider>
+        <BrowserErrorReporter />
       </body>
     </html>
   );
