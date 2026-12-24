@@ -9,7 +9,7 @@ export const DEFAULT_PARTNER_CARDS = [
   {
     tag: "Coming soon",
     title: "Workspace",
-    description: "Business email and docs for your brand — partner integration on the way.",
+    description: "Business email and shared documents on your own domain.",
     imageUrl:
       "https://images.unsplash.com/photo-1522071820081-009f0129c71c?auto=format&fit=crop&w=900&q=80",
     comingSoon: true,
@@ -27,7 +27,7 @@ export const DEFAULT_PARTNER_CARDS = [
   {
     tag: "Coming soon",
     title: "Business email",
-    description: "Professional inboxes on your domain when the partner goes live.",
+    description: "Email addresses like you@yourbusiness.com.",
     imageUrl:
       "https://images.unsplash.com/photo-1596526131083-e8c633c948d2?auto=format&fit=crop&w=900&q=80",
     comingSoon: true,
@@ -36,7 +36,7 @@ export const DEFAULT_PARTNER_CARDS = [
   {
     tag: "Coming soon",
     title: "WordPress",
-    description: "Point your domain at WordPress hosting when we flip the switch.",
+    description: "WordPress hosting for your domain.",
     imageUrl:
       "https://images.unsplash.com/photo-1432888498266-38ffec3eaf0a?auto=format&fit=crop&w=900&q=80",
     comingSoon: true,
@@ -46,18 +46,18 @@ export const DEFAULT_PARTNER_CARDS = [
 
 export const DEFAULT_HOME = {
   slug: "home",
-  eyebrow: "Domains built for entrepreneurs",
-  headline: "Bet on yourself",
+  eyebrow: "Domains for small businesses",
+  headline: "Find a domain for your business",
   headlineAccent: ".",
-  subcopy: "You've got the vision. Start with a domain that means business.",
-  searchPlaceholder: "Find my domain.",
+  subcopy: "Search for a name, see the live price and point it at any host.",
+  searchPlaceholder: "Search for a domain",
   heroImageUrl:
     "https://images.unsplash.com/photo-1556157382-97eda2d62296?auto=format&fit=crop&w=1400&q=80",
   heroImagePublicId: "",
   heroCaption: "",
   heroCaptionHref: "",
   statsJson: JSON.stringify(DEFAULT_HOME_STATS),
-  partnersTitle: "The one-stop shop to launch your business",
+  partnersTitle: "Coming to Zeohost",
   partnersSubcopy: "",
 };
 

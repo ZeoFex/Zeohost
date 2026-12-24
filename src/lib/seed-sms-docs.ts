@@ -8,7 +8,7 @@ export const DEFAULT_SMS_DOCS = [
     sortOrder: 10,
     body: `SMS & OTP is Zeohost’s messaging API.
 
-You need a Zeohost customer account to open this documentation, create projects, and issue keys. A browser login does not authorize API calls — every request uses an API key.
+You need a Zeohost customer account to open this documentation, create projects, and issue keys. Signing in to the website does not authorize API calls. Every request needs an API key.
 
 Use OTP when an app needs a one-time code to confirm a phone number. Use SMS when you already know the message text.
 
@@ -152,24 +152,24 @@ curl -X POST {{baseUrl}}/api/v1/sms/send \\
     title: "Message statuses",
     summary: "What each status means after you send.",
     sortOrder: 80,
-    body: `- \`queued\` — stored and waiting
-- \`processing\` — a worker has claimed it
-- \`sent\` — handed to the connector
-- \`delivered\` — a receipt was recorded
-- \`failed\` — it could not be sent after the retries
-- \`expired\` — it was not completed in time
-- \`rejected\` — the connector refused it`,
+    body: `- \`queued\`: stored and waiting
+- \`processing\`: a worker has claimed it
+- \`sent\`: handed to the connector
+- \`delivered\`: a receipt was recorded
+- \`failed\`: it could not be sent after the retries
+- \`expired\`: it was not completed in time
+- \`rejected\`: the connector refused it`,
   },
   {
     slug: "errors",
     title: "Errors",
     summary: "The status code tells you what to fix.",
     sortOrder: 90,
-    body: `- \`400\` — the phone, purpose, sender, or message is not valid
-- \`401\` — the API key is missing or invalid
-- \`403\` — the key does not have the required scope
-- \`404\` — that message or request does not exist
-- \`429\` — the cooldown or a rate limit blocked the call
+    body: `- \`400\`: the phone, purpose, sender, or message is not valid
+- \`401\`: the API key is missing or invalid
+- \`403\`: the key does not have the required scope
+- \`404\`: that message or request does not exist
+- \`429\`: the cooldown or a rate limit blocked the call
 
 The response body is \`{ "success": false, "error": "..." }\`.`,
   },

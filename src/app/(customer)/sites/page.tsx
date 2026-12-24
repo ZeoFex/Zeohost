@@ -32,7 +32,7 @@ export default async function SitesPage() {
             <p className="page-kicker">Workspace</p>
             <h1 className="text-3xl font-extrabold tracking-tight text-[var(--navy)] sm:text-[2.1rem]">Your sites</h1>
             <p className="mt-2 max-w-xl text-sm leading-6 text-[var(--muted)] sm:text-[0.95rem]">
-              Import from GitHub, watch the build console, and open production-ready previews — static or full SSR with databases.
+              Import from GitHub, watch the build console, and open a preview. Static sites and full server apps with databases both work.
             </p>
             <div className="mt-5 flex flex-wrap gap-2">
               <a href="#repositories" className="btn btn-primary">

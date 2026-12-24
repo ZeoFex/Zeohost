@@ -16,7 +16,7 @@ export const metadata: Metadata = {
   alternates: { canonical: "https://www.zeohost.store/search" },
   openGraph: {
     title: "Domain search · Zeohost",
-    description: "Find an available domain and check live prices instantly.",
+    description: "Find an available domain and check live prices.",
     url: "https://www.zeohost.store/search",
   },
 };

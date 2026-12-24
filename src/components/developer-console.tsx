@@ -103,7 +103,7 @@ export function DeveloperKeyForm({ projects }: { projects: { id: string; name: s
       <h2 className="font-bold text-[var(--navy)]">Developer API key</h2>
       <p className="text-sm text-[var(--muted)]">
         Creates a <code className="rounded bg-[var(--field-bg)] px-1">zh_test_</code> key. Production keys are issued after
-        we connect a live SMS provider — open Support to request one.
+        we connect a live SMS provider. Open Support to request one.
       </p>
       {projects.length ? (
         <label className="field">

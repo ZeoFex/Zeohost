@@ -15,11 +15,11 @@ import { getHomepageCms } from "@/lib/services/cms.service";
 export const dynamic = "force-dynamic";
 
 export const metadata: Metadata = {
-  title: { absolute: `${SITE_NAME} — Buy domains, manage DNS & host sites` },
+  title: { absolute: `${SITE_NAME} | Buy domains, manage DNS & host sites` },
   description: SITE_DESCRIPTION,
   alternates: { canonical: "https://www.zeohost.store/" },
   openGraph: {
-    title: `${SITE_NAME} — Domains, hosting & SMS`,
+    title: `${SITE_NAME} | Domains, hosting & SMS`,
     description: SITE_TAGLINE,
     url: "https://www.zeohost.store/",
   },
@@ -214,7 +214,7 @@ export default async function HomePage() {
                     Point your domain at any host.
                   </h2>
                   <p className="mt-4 max-w-xl nm-text-muted">
-                    Keep DNS here and add the A or CNAME records your host asks for — Vercel, Netlify, Cloudflare,
+                    Keep DNS here and add the A or CNAME records your host asks for: Vercel, Netlify, Cloudflare,
                     cPanel, or wherever your site already runs.
                   </p>
                   <div className="mt-6 flex flex-wrap gap-3">
