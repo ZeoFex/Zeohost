@@ -73,7 +73,7 @@ export function EnvVarsEditor({
           <p className="text-sm font-bold text-[var(--navy)]">Environment variables</p>
           <p className="mt-1 text-xs text-[var(--muted)]">
             {hint ??
-              "Paste your full .env into the box or any KEY field — rows are created and filled automatically."}
+              "Paste your full .env into the box or any KEY field, and the rows fill in automatically."}
           </p>
         </div>
         <button

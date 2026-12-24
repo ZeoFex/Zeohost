@@ -3,9 +3,9 @@ import { getAppUrl } from "@/lib/env";
 export const SITE_NAME = "Zeohost";
 /** Canonical production origin used for SEO when env is missing or still local. */
 export const SITE_ORIGIN = "https://www.zeohost.store";
-export const SITE_TAGLINE = "Domain registration, DNS, hosting, and SMS — built for growing businesses.";
+export const SITE_TAGLINE = "Domains, DNS, hosting and SMS for small businesses.";
 export const SITE_DESCRIPTION =
-  "Search and buy domains, manage DNS, and launch hosting with Zeohost. Simple checkout, live availability, and tools built for your business.";
+  "Search for and buy domains, manage DNS and set up hosting with Zeohost. See live prices and availability before you pay.";
 
 export const SEO_KEYWORDS = [
   "domain registration",

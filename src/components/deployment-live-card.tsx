@@ -133,7 +133,7 @@ export function DeploymentLiveCard({ account: initial }: { account: DeploymentAc
             <div className="flex h-full min-h-[14rem] flex-col items-center justify-center gap-2 px-6 text-center text-sm text-white/75">
               <span className="text-xs font-bold uppercase tracking-[0.14em] text-white/45">Preview</span>
               {account.deployStatus === "BUILDING"
-                ? "Build in progress — preview unlocks when the runtime is healthy."
+                ? "Build in progress. The preview opens once the app passes its health check."
                 : "Preview will appear here after a successful deploy."}
             </div>
           )}

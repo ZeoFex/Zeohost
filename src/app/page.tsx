@@ -214,7 +214,7 @@ export default async function HomePage() {
                     Point your domain at any host.
                   </h2>
                   <p className="mt-4 max-w-xl nm-text-muted">
-                    Keep DNS here and add the A or CNAME records your host asks for — Vercel, Netlify, Cloudflare,
+                    Keep DNS here and add the A or CNAME records your host asks for: Vercel, Netlify, Cloudflare,
                     cPanel, or wherever your site already runs.
                   </p>
                   <div className="mt-6 flex flex-wrap gap-3">
