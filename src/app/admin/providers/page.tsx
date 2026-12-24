@@ -73,7 +73,7 @@ export default async function AdminProvidersPage() {
       <section className="card p-5">
         <h2 className="font-bold text-[var(--navy)]">Payment</h2>
         <p className="mt-2 text-sm text-[var(--muted)]">
-          <code className="rounded bg-[#f6f8fb] px-1.5 py-0.5">PAYMENT_PROVIDER=paystack</code> — customers pay
+          <code className="rounded bg-[#f6f8fb] px-1.5 py-0.5">PAYMENT_PROVIDER=paystack</code>: customers pay
           through Paystack before domains are registered. name.com bills your account credit for live registers.
         </p>
       </section>

@@ -92,7 +92,7 @@ export function PricingEditor({ rows }: { rows: Row[] }) {
             <option value="cost-asc">Cheapest cost first</option>
             <option value="cost-desc">Highest cost first</option>
             <option value="margin">Highest margin first</option>
-            <option value="tld">A–Z</option>
+            <option value="tld">A to Z</option>
           </select>
         </label>
         <p className="text-sm text-[var(--muted)]">

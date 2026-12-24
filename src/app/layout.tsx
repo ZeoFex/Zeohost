@@ -28,7 +28,7 @@ const mono = JetBrains_Mono({
 export const metadata: Metadata = {
   metadataBase: new URL(absoluteUrl("/")),
   title: {
-    default: `${SITE_NAME} — Domains, hosting & SMS`,
+    default: `${SITE_NAME} | Domains, hosting & SMS`,
     template: `%s · ${SITE_NAME}`,
   },
   description: SITE_DESCRIPTION,
@@ -46,7 +46,7 @@ export const metadata: Metadata = {
     locale: "en_US",
     url: absoluteUrl("/"),
     siteName: SITE_NAME,
-    title: `${SITE_NAME} — Domains, hosting & SMS`,
+    title: `${SITE_NAME} | Domains, hosting & SMS`,
     description: SITE_TAGLINE,
     images: [
       {
@@ -59,7 +59,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: `${SITE_NAME} — Domains, hosting & SMS`,
+    title: `${SITE_NAME} | Domains, hosting & SMS`,
     description: SITE_TAGLINE,
     images: [absoluteUrl("/brand/logo.png")],
   },

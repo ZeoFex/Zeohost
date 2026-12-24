@@ -15,11 +15,11 @@ import { getHomepageCms } from "@/lib/services/cms.service";
 export const dynamic = "force-dynamic";
 
 export const metadata: Metadata = {
-  title: { absolute: `${SITE_NAME} — Buy domains, manage DNS & host sites` },
+  title: { absolute: `${SITE_NAME} | Buy domains, manage DNS & host sites` },
   description: SITE_DESCRIPTION,
   alternates: { canonical: "https://www.zeohost.store/" },
   openGraph: {
-    title: `${SITE_NAME} — Domains, hosting & SMS`,
+    title: `${SITE_NAME} | Domains, hosting & SMS`,
     description: SITE_TAGLINE,
     url: "https://www.zeohost.store/",
   },

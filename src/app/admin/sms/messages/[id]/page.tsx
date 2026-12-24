@@ -57,7 +57,7 @@ export default async function AdminSmsMessagePage({ params }: { params: Promise<
         <div>
           <p className="text-sm text-[var(--muted)]">Route</p>
           <p className="font-semibold">
-            {message.route === "mock" ? "mock — development connector, not a mobile network" : message.route}
+            {message.route === "mock" ? "mock (development connector, not a mobile network)" : message.route}
           </p>
         </div>
         <div>
